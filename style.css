@@ -1,0 +1,40 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.wrapper {
+    margin-inline: 4rem;
+}
+
+.flex {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-block: 20px;
+}
+
+#timer {
+    font-size: 3rem;
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 260px;
+    padding: 20px;
+}
+
+button {
+    padding: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    margin-block: 20px;
+    margin-right: 10px;
+}
